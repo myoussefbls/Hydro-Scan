@@ -35,6 +35,7 @@ namespace AnomalyChecker.User
                 "Yanisbalas",
                 "GP.autodesk",
                 "mohamed-youssef.krafess",
+                "mykrafess",
             };
 
             return authentifiedUsers.Contains(_id);

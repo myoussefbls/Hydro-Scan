@@ -30,6 +30,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>AnomalyChecker.addin</ApplicationManifest>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
@@ -53,6 +56,7 @@
   <ItemGroup>
     <Compile Include="Commands\TransactionCommand.cs" />
     <Compile Include="Commands\TransactionlessCommand.cs" />
+    <Compile Include="ExtApp.cs" />
     <Compile Include="ExtCom.cs" />
     <Compile Include="External Events Handlers\ExternalEventHandler.cs" />
     <Compile Include="External Events Handlers\TransactionExternalEventHandler.cs" />
@@ -107,6 +111,11 @@
     <Resource Include="UI Ressources\RightArrow.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AnomalyChecker.addin">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

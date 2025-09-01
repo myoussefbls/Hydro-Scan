@@ -4,7 +4,7 @@
 library
 C#
 .cs
-D:\Dropbox\9100_Free\02_Developpement\8000_Revit Addins\7500_AnomalyChecker\AnomalyChecker\AnomalyChecker\obj\Debug\
+C:\Users\mykrafess\00_Developpements\01_HydroScan\HydroScan\AnomalyChecker\obj\Debug\
 AnomalyChecker
 none
 false
@@ -12,7 +12,7 @@ DEBUG;TRACE
 
 31083808654
 
-24-1486493278
+25-1044904538
 151694235982
 UI\ConfigWindow.xaml;UI\LaunchWindow.xaml;UI\MainWindow.xaml;
 

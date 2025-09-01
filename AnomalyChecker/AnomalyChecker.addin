@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>AnomalyChecker</Name>
+		<Assembly>AnomalyChecker.dll</Assembly>
+		<AddInId>8D83C886-B739-4ACD-A9DB-1BC78F315B93</AddInId>
+		<FullClassName>AnomalyChecker.ExtApp</FullClassName>
+		<VendorId>BALAS</VendorId>
+		<VendorDescription>plugin de contrôle des materiaux</VendorDescription>
+	</AddIn>
+</RevitAddIns>
